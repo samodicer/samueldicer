@@ -160,11 +160,12 @@ onMounted(() => {
         <p class="hello">Hello, I’m</p>
         <h1 id="name">Samuel Dičér</h1>
         <p class="identity-role">
-          I’m a frontend developer with 4+ years of software development
-          experience, specializing in enterprise applications and public
-          websites. I focus on intuitive, responsive interfaces, reusable
-          components and maintainable architecture, with SEO in mind.
-          Experienced in AI-assisted development.
+          I’m a software developer with 4+ years of experience building web
+          applications and websites with Vue.js, Nuxt, React, and Next.js using
+          TypeScript. I focus on responsive, reusable interfaces, scalable
+          frontend architecture, API integration, and technical SEO.
+          Experienced in owning frontend codebases and using AI-assisted
+          development workflows.
         </p>
         <p class="available"><span /> Open to new opportunities</p>
         <button
@@ -289,8 +290,8 @@ onMounted(() => {
             :key="activeProject.id"
             class="detail-content"
           >
-            <p class="detail-category">{{ activeProject.label }}</p>
             <h2>{{ activeProject.name }}</h2>
+            <p class="detail-category">{{ activeProject.description }}</p>
             <p class="project-stack modal-accent">
               {{ activeProject.stack.join(", ") }}
             </p>

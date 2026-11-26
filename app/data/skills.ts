@@ -5,7 +5,7 @@ export const technicalSkills = [
   },
   {
     title: "Frameworks",
-    items: ["Vue 3 (Composition API)", "Nuxt", "React", "Next.js"],
+    items: ["Vue.js", "Nuxt", "React", "Next.js"],
   },
   {
     title: "UI & Styling",
@@ -14,7 +14,7 @@ export const technicalSkills = [
   {
     title: "Other Tools & Integrations",
     items: [
-      "Git (Git Flow)",
+      "Git",
       "GitHub",
       "GitHub Actions",
       "Docker",

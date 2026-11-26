@@ -5,19 +5,19 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: "en" },
-      title: "Samuel Dičér — Frontend Developer",
+      title: "Samuel Dičér — Software Developer",
       meta: [
         {
           name: "description",
           content:
-            "Frontend developer crafting thoughtful digital experiences with Vue, Nuxt, React and TypeScript. Explore the work and experience of Samuel Dičér.",
+            "Software developer building web applications and websites with Vue.js, Nuxt, React, Next.js, and TypeScript.",
         },
         { name: "theme-color", content: "#ffffff" },
-        { property: "og:title", content: "Samuel Dičér — Frontend Developer" },
+        { property: "og:title", content: "Samuel Dičér — Software Developer" },
         {
           property: "og:description",
           content:
-            "Thoughtful interfaces. Solid foundations. Vue, Nuxt, React & TypeScript.",
+            "Responsive interfaces, scalable frontend architecture, API integration, and technical SEO.",
         },
         { property: "og:type", content: "website" },
       ],

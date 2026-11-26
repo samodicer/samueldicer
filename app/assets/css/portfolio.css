@@ -508,6 +508,12 @@ h1 > span {
   color: var(--muted);
   margin-top: 19px;
 }
+.project-description {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 12px 0 0;
+}
 .detail-content h2 {
   font-family: "Manrope Variable", sans-serif;
   font-size: 35px;
@@ -1017,9 +1023,22 @@ h1 > span {
     top: 46%;
     padding: 18px 20px;
     max-height: calc(100% - 18px);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
     border-radius: 19px;
     box-shadow: 0 15px 80px #74665924;
     background: #fff;
+  }
+  .detail-top {
+    flex: 0 0 auto;
+  }
+  .detail-content {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--taupe) transparent;
   }
   .detail-content h2 {
     font-size: 30px;
